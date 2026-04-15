@@ -1,0 +1,7 @@
+## Interface: 20505
+## Title: Bear Necessities
+## Notes: Druid quality-of-life: flight path cancel-form button, safe flight form cancel keybind, and pre-combat relic auto-restore.
+## Author: sirsquirrels
+## Version: 1.0.0
+
+BearNecessities.lua
